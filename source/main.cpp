@@ -3,7 +3,10 @@
 #include <vector>
 #include "optick.h"
 #include "world.h"
+
+#ifndef __APPLE__
 #include <stacktrace>
+#endif // __APPLE__
 
 void init_world(SDL_Renderer* renderer, World& world);
 void render_world(SDL_Window* window, SDL_Renderer* renderer, World& world);
